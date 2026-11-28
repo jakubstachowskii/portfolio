@@ -265,3 +265,7 @@ Fazy 0–1b (fundament, research stylu, design system) zmergowane w PR #1–#3. 
 
 - Własna domena (usuwa `X-Robots-Tag: noindex` z adresu `.vercel.app`, obecnie SEO w Lighthouse 0.66).
 - CV i zdjęcie, gdy będą gotowe.
+
+## 2026-11-28 — CV z wpisem o Linuxie
+
+- Nowa wersja `public/Jakub-Stachowski-CV.pdf`: w umiejętnościach dodany Linux (Ubuntu), poza tym bez zmian w treści (poza kropką po punkcie o JavaScripcie). Jedna strona, bez numeru telefonu.
